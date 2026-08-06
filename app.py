@@ -357,7 +357,8 @@ def chat():
         "berapa biaya bleaching", "harga bleaching", "biaya bleaching",
         "berapa harga bleaching", "tarif bleaching"
     ]
-
+   
+ 
     if any(word in user_message for word in biaya_scaling_keywords):
         user_context[user_id] = "scaling"
         return jsonify({"reply": "Estimasi biaya scaling di Rizki Dental mulai dari Rp200.000 😊"})
@@ -373,6 +374,10 @@ def chat():
     if any(word in user_message for word in biaya_bleaching_keywords):
         user_context[user_id] = "bleaching"
         return jsonify({"reply": "Estimasi biaya bleaching mulai dari Rp1.500.000 😊"})
+
+    
+
+    
 
     # ==============================
     # KEYWORD EDUKASI
